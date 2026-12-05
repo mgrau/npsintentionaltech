@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="10" fill="#fbf8f3"/>
+  <rect x="0" y="0" width="64" height="7" fill="#e8923a"/>
+  <text x="29" y="49" text-anchor="middle" font-family="Garamond, Georgia, 'Times New Roman', serif" font-size="46" font-weight="700" fill="#c96a12">N</text>
+  <rect x="50" y="18" width="4" height="32" fill="#5f5b56"/>
+</svg>
