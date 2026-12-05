@@ -1,0 +1,43 @@
+---
+import Icon from './Icon.astro';
+import { site, joinMailto } from '../site';
+---
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand">{site.name}</p>
+        <p><em>{site.tagline}</em></p>
+        <ul class="contact-links">
+          <li><a href={`mailto:${site.email}`}><Icon name="mail" />{site.email}</a></li>
+          <li>
+            <a href={site.instagram} rel="noopener"><Icon name="instagram" /><span><span class="visually-hidden">Instagram </span>{site.instagramHandle}</span></a>
+          </li>
+        </ul>
+      </div>
+      <div>
+        <h2>Pages</h2>
+        <ul>
+          <li><a href="/">Home</a></li>
+          {site.nav.map((item) => <li><a href={item.href}>{item.label}</a></li>)}
+        </ul>
+      </div>
+      <div>
+        <h2>Act</h2>
+        <ul>
+          <li><a href={joinMailto}>Join the mailing list</a></li>
+          <li><a href="/get-involved/#speak">Speak at a School Board meeting</a></li>
+          <li><a href={site.cta.href}>More ways to help</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fineprint">
+      <p>
+        {site.name} is an independent volunteer group, not affiliated with Norfolk Public Schools or the City of
+        Norfolk.
+      </p>
+      <p>This site uses no cookies, ads or trackers.</p>
+    </div>
+  </div>
+</footer>

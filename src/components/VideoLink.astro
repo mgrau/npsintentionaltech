@@ -1,0 +1,18 @@
+---
+// A link to a video, styled as a card with a play button. A plain link, not an embedded player,
+// so no YouTube code or cookies load on our pages.
+interface Props {
+  href: string;
+  title: string;
+  meta: string;
+}
+const { href, title, meta } = Astro.props;
+---
+
+<a class="video" href={href} rel="noopener">
+  <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M7 4.5v15l13-7.5z" /></svg></span>
+  <span>
+    <span class="video-title">{title}</span>
+    <span class="video-meta">{meta}</span>
+  </span>
+</a>

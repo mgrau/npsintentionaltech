@@ -1,0 +1,21 @@
+---
+import { getCollection } from 'astro:content';
+
+interface Props {
+  section: 'book' | 'research' | 'systems' | 'groups';
+}
+const { section } = Astro.props;
+const items = (await getCollection('reading', (r) => r.data.section === section)).sort((a, b) => a.data.order - b.data.order);
+---
+
+<ul class="linklist">
+  {
+    items.map(({ data: r }) => (
+      <li>
+        <span class="src">{r.source}</span>
+        <a href={r.url} rel="noopener">{r.book ? <cite>{r.title}</cite> : r.title}</a>
+        {r.note && <span class="desc">{r.note}</span>}
+      </li>
+    ))
+  }
+</ul>

@@ -1,0 +1,29 @@
+---
+import Base from '../layouts/Base.astro';
+import Goals from '../components/Goals.astro';
+import JoinBand from '../components/JoinBand.astro';
+---
+
+<Base title="Our Goals" description="Five changes Norfolk Parents for Intentional Tech is asking Norfolk Public Schools to make.">
+  <header class="page-head">
+    <div class="wrap">
+      <h1>Our goals for Norfolk Public Schools</h1>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="wrap narrow">
+      <Goals large />
+      <div class="callout" style="margin-top: 2.5rem;">
+        <h2>The first step: find out what is happening now</h2>
+        <p>
+          We are asking Norfolk Public Schools to survey and audit student screen use: how long students spend on
+          devices each day, grade by grade, and which apps and programs they use, in class and for homework. Good
+          decisions start with good information.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <JoinBand />
+</Base>

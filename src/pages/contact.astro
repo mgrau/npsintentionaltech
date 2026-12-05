@@ -1,0 +1,29 @@
+---
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import { site } from '../site';
+---
+
+<Base title="Contact" description="Email or follow Norfolk Parents for Intentional Tech.">
+  <header class="page-head">
+    <div class="wrap">
+      <h1>Get in touch</h1>
+      <p class="lede">Email us to join the mailing list, share feedback or find a way to help.</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="wrap narrow">
+      <ul class="contact-links" style="font-size: 1.2rem;">
+        <li><a href={`mailto:${site.email}`}><Icon name="mail" />{site.email}</a></li>
+        <li>
+          <a href={site.instagram} rel="noopener"><Icon name="instagram" /><span><span class="visually-hidden">Instagram </span>{site.instagramHandle}</span></a>
+        </li>
+      </ul>
+      <p class="muted" style="margin-top: 2rem;">
+        {site.name} is an independent volunteer group of Norfolk parents and educators. We are not affiliated with
+        Norfolk Public Schools or the City of Norfolk.
+      </p>
+    </div>
+  </section>
+</Base>

@@ -1,0 +1,16 @@
+# Upcoming events. Add new ones at the top. Past events hide themselves automatically.
+# date must be YYYY-MM-DD.
+
+- id: 2026-12-16-school-board
+  title: Norfolk School Board meeting
+  date: '2026-12-16'
+  time: Meeting starts at 4 p.m. Public comments usually begin around 7 p.m.
+  place: School Administration Building, 12th floor Board Room
+  address: 800 E. City Hall Avenue, Norfolk, VA 23510
+  mapUrl: https://www.google.com/maps/search/800+E.+City+Hall+Avenue,+Norfolk,+VA+23510
+  summary: >-
+    Join us for public comments and tell the board your concerns about screen use and EdTech in
+    the classroom. Each speaker gets three minutes.
+  link:
+    label: How to sign up to speak
+    url: /get-involved/#speak

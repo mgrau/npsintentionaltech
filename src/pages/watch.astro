@@ -1,0 +1,40 @@
+---
+import Base from '../layouts/Base.astro';
+import VideoLink from '../components/VideoLink.astro';
+import JoinBand from '../components/JoinBand.astro';
+import { site } from '../site';
+---
+
+<Base title="Watch" description="Norfolk parents speaking to the School Board about screens and EdTech in the classroom.">
+  <header class="page-head">
+    <div class="wrap">
+      <h1>Watch: parents speak to the School Board</h1>
+      <p class="lede">
+        Our members have spoken during public comments at School Board meetings since September 2026. Our first comment
+        asked the Board to review screen use and the EdTech programs in our classrooms.
+      </p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="wrap narrow">
+      <ul class="videos">
+        <li>
+          <VideoLink
+            href="https://www.youtube.com/watch?v=quArBYsDbfw&t=1500s"
+            title="School Board Business Meeting, September 16, 2026"
+            meta="Norfolk Public Schools on YouTube. Our comment begins at 25:00."
+          />
+        </li>
+      </ul>
+      <p style="margin-top: 1.5rem;">
+        Clips of our later comments are on <a href={site.instagram} rel="noopener">our Instagram</a>.
+      </p>
+      <p>
+        Want to speak yourself? <a href="/get-involved/#speak">Here is how to sign up.</a>
+      </p>
+    </div>
+  </section>
+
+  <JoinBand />
+</Base>

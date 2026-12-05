@@ -1,0 +1,21 @@
+---
+import { getCollection } from 'astro:content';
+interface Props {
+  large?: boolean;
+}
+const { large = false } = Astro.props;
+const goals = (await getCollection('goals')).sort((a, b) => a.data.order - b.data.order);
+---
+
+<ol class:list={['goals', { large }]}>
+  {
+    goals.map(({ data: g }) => (
+      <li>
+        <div>
+          <p>{g.ask}</p>
+          {g.exception && <p class="note">({g.exception})</p>}
+        </div>
+      </li>
+    ))
+  }
+</ol>

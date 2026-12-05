@@ -1,0 +1,32 @@
+---
+import Base from '../layouts/Base.astro';
+import LinkList from '../components/LinkList.astro';
+import JoinBand from '../components/JoinBand.astro';
+---
+
+<Base title="Resources" description="A book, research, news about school systems cutting back on screens, and groups with aligned goals.">
+  <header class="page-head">
+    <div class="wrap">
+      <h1>Resources</h1>
+      <p class="lede">What we are reading, and who else is doing this work.</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="wrap narrow">
+      <h2>A book on the subject</h2>
+      <LinkList section="book" />
+
+      <h2 style="margin-top: 3rem;">Research and reporting</h2>
+      <LinkList section="research" />
+
+      <h2 style="margin-top: 3rem;">Other school systems cutting back</h2>
+      <LinkList section="systems" />
+
+      <h2 style="margin-top: 3rem;">Groups with aligned goals</h2>
+      <LinkList section="groups" />
+    </div>
+  </section>
+
+  <JoinBand />
+</Base>

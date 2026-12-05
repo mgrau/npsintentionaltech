@@ -1,0 +1,60 @@
+---
+// The site header. It stays at the top of the window on every page (position: sticky in global.css).
+// On small screens the menu folds behind a "Menu" button.
+import Icon from './Icon.astro';
+import { site } from '../site';
+
+const path = Astro.url.pathname;
+const isCurrent = (href: string) => path === href || path.startsWith(href);
+---
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/">
+      <span class="brand-top">NORFOLK PARENTS</span>{" "}
+      <span class="brand-bottom">FOR INTENTIONAL TECH</span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+      Menu
+    </button>
+
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <ul>
+        {
+          site.nav.map((item) => (
+            <li>
+              <a href={item.href} aria-current={isCurrent(item.href) ? 'page' : undefined}>
+                {item.label}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+      <div class="social">
+        <a href={`mailto:${site.email}`} aria-label="Email us" title="Email us"><Icon name="mail" size="1.4em" /></a>
+        <a href={site.instagram} rel="noopener" aria-label="Instagram" title="Instagram"><Icon name="instagram" size="1.4em" /></a>
+      </div>
+      <a class="btn sm" href={site.cta.href} aria-current={isCurrent(site.cta.href) ? 'page' : undefined}>{site.cta.label}</a>
+    </nav>
+  </div>
+</header>
+
+<script>
+  const toggle = document.querySelector<HTMLButtonElement>('.nav-toggle');
+  const nav = document.getElementById('site-nav');
+  if (toggle && nav) {
+    const setOpen = (open: boolean) => {
+      nav.classList.toggle('open', open);
+      toggle.setAttribute('aria-expanded', String(open));
+    };
+    toggle.addEventListener('click', () => setOpen(!nav.classList.contains('open')));
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && nav.classList.contains('open')) {
+        setOpen(false);
+        toggle.focus();
+      }
+    });
+  }
+</script>

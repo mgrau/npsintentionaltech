@@ -1,0 +1,17 @@
+---
+import Icon from './Icon.astro';
+import { site, joinMailto } from '../site';
+---
+
+<section class="section band" aria-labelledby="join-heading">
+  <div class="wrap">
+    <div class="section-head" style="margin-bottom: 1.5rem;">
+      <h2 id="join-heading">Join us, and join a growing movement.</h2>
+      <p>Join the mailing list to hear about School Board meetings and ways to help.</p>
+    </div>
+    <div class="btn-row">
+      <a class="btn primary" href={joinMailto}><Icon name="mail" />Join our mailing list</a>
+      <a class="btn ghost" href={site.instagram} rel="noopener"><Icon name="instagram" />Follow on Instagram</a>
+    </div>
+  </div>
+</section>

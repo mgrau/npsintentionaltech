@@ -1,0 +1,71 @@
+---
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import Events from '../components/Events.astro';
+import { site, joinMailto } from '../site';
+
+const next = [
+  { href: '/goals/', title: 'Our goals', text: 'Five changes we are asking Norfolk Public Schools to make, and the first step.' },
+  { href: '/watch/', title: 'Watch', text: 'Parents speaking to the School Board during public comments.' },
+  { href: '/get-involved/', title: 'Get involved', text: 'Six things you can do this week, from one email to three minutes at the podium.' },
+  { href: '/resources/', title: 'Resources', text: 'A book, the research, other school systems cutting back, and groups with aligned goals.' },
+];
+---
+
+<Base>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 class="wordmark">
+          <span class="wordmark-top">NORFOLK PARENTS</span>
+          <span class="wordmark-bottom">FOR INTENTIONAL TECH</span>
+        </h1>
+        <p class="tagline">{site.tagline}</p>
+        <p class="lede">
+          We are parents and educators concerned about EdTech and screen use in Norfolk Public Schools classrooms.
+          Parents across the country are asking their districts to rethink EdTech and screen use. Join us, and join a
+          growing movement.
+        </p>
+        <div class="btn-row">
+          <a class="btn" href={joinMailto}><Icon name="mail" />Join our mailing list</a>
+          <a class="btn ghost" href={site.instagram} rel="noopener"><Icon name="instagram" />Follow on Instagram</a>
+        </div>
+      </div>
+      <Events limit={1} heading="h2" />
+    </div>
+  </section>
+
+  <section class="section tint" aria-labelledby="why-heading">
+    <div class="wrap narrow">
+      <h2 id="why-heading">Why we&rsquo;re here</h2>
+      <p>
+        Students in Norfolk, starting in kindergarten, use iPads and Chromebooks in class, including reading and math
+        apps such as Lexia, Edmentum Exact Path and Zearn. We want every screen in a Norfolk classroom to be there for a
+        reason someone can explain, at an age when it helps, and with independent evidence that it works better than a
+        teacher, a book and a pencil.
+      </p>
+      <p>
+        We are not alone. School boards in Fairfax County, Virginia Beach, Chesterfield County and Los Angeles have
+        started limiting classroom screens, and Sweden is putting printed textbooks back in its classrooms.
+      </p>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="next-heading">
+    <div class="wrap">
+      <h2 id="next-heading">Where to next</h2>
+      <ul class="grid two" style="list-style: none; padding: 0; margin: 0;">
+        {
+          next.map((n) => (
+            <li class="card accent">
+              <h3>
+                <a href={n.href}>{n.title}</a>
+              </h3>
+              <p>{n.text}</p>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+</Base>

@@ -1,0 +1,46 @@
+# Our five goals for Norfolk Public Schools.
+# "ask" is the group's official wording (it matches the flyer). "why" is a longer explanation, not shown yet.
+
+- id: screen-time-guidelines
+  order: 1
+  title: Screen-time guidelines by grade
+  ask: Enact age-differentiated screen time guidelines by grade, starting with elimination of 1:1 devices for younger learners.
+  exception: 'Exception: assistive technology or platforms that are part of a student’s IEP or 504 plan.'
+  why: >-
+    A kindergartner and a high school junior need different things from a school day. Young children
+    learn to read, write and reason through books, pencils, conversation and hands-on work, so the
+    youngest grades are the place to start.
+
+- id: assess-effectiveness
+  order: 2
+  title: An honest assessment of what works
+  ask: Conduct an assessment of the effectiveness of devices and EdTech.
+  why: >-
+    Norfolk Public Schools should be able to show, with independent evidence and its own results,
+    that each device and program it pays for teaches children better than what it replaced.
+    Programs that cannot show that should go.
+
+- id: allow-listing
+  order: 3
+  title: Allow-listed websites, grade by grade
+  ask: Implement allow-listing of approved websites for students, grade by grade.
+  why: >-
+    Most school filters block a list of known bad sites and let everything else through. An
+    allow-list works the other way around: students can reach only the sites approved for their
+    grade, which keeps games, video and ads off school devices during class.
+
+- id: device-opt-out
+  order: 4
+  title: A device opt-out for families
+  ask: Offer an opt-out of the 1:1 device.
+  why: >-
+    Families who want their child to learn with books, paper and pencil should be able to choose
+    that, without their child being penalized or left out.
+
+- id: advisory-committee
+  order: 5
+  title: A Tech Advisory Committee
+  ask: Establish a Tech Advisory Committee made up of parents and teachers.
+  why: >-
+    Decisions about classroom technology should include the people closest to children: the
+    teachers who use it every day and the parents whose children live with the results.

@@ -1,0 +1,95 @@
+---
+// Upcoming events from src/data/events.yaml. Past events hide themselves in the visitor's
+// browser, so the list stays right even if nobody rebuilds the site.
+
+import { getCollection } from 'astro:content';
+import { joinMailto } from '../site';
+
+interface Props {
+  limit?: number;
+  heading?: 'h2' | 'h3';
+}
+
+const { limit = 0, heading: Heading = 'h3' } = Astro.props;
+const events = (await getCollection('events')).sort((a, b) => a.data.date.localeCompare(b.data.date));
+
+const longDate = (ymd: string) =>
+  new Date(`${ymd}T12:00:00Z`).toLocaleDateString('en-US', {
+    weekday: 'long',
+    month: 'long',
+    day: 'numeric',
+    year: 'numeric',
+    timeZone: 'UTC',
+  });
+---
+
+<div class="events" data-events data-limit={limit}>
+  {
+    events.map(({ data: e }) => (
+      <article class="card event-card" data-event-date={e.date}>
+        <p class="eyebrow">Next up</p>
+        <Heading>{e.title}</Heading>
+        <p class="event-when">
+          {longDate(e.date)}
+          <br />
+          <span class="muted" style="font-weight: 400;">
+            {e.time}
+          </span>
+        </p>
+        <p class="event-where">
+          {e.place}
+          {e.address && (
+            <>
+              <br />
+              {e.mapUrl ? (
+                <a href={e.mapUrl} rel="noopener">
+                  {e.address}
+                </a>
+              ) : (
+                e.address
+              )}
+            </>
+          )}
+        </p>
+        <p>{e.summary}</p>
+        {e.link && (
+          <p>
+            <a href={e.link.url}>{e.link.label} &rarr;</a>
+          </p>
+        )}
+      </article>
+    ))
+  }
+  <div class="card event-card" data-events-empty hidden>
+    <p class="eyebrow">Next up</p>
+    <Heading>We are planning our next meeting</Heading>
+    <p>
+      <a href={joinMailto}>Join the mailing list</a> and we will tell you as soon as it is on the calendar.
+    </p>
+  </div>
+</div>
+
+<style>
+  .events {
+    display: grid;
+    gap: 1.5rem;
+  }
+</style>
+
+<script>
+  const now = new Date();
+  const pad = (n: number) => String(n).padStart(2, '0');
+  const today = `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
+
+  document.querySelectorAll<HTMLElement>('[data-events]').forEach((group) => {
+    const limit = Number(group.dataset.limit || 0);
+    let shown = 0;
+    group.querySelectorAll<HTMLElement>('[data-event-date]').forEach((el) => {
+      const past = (el.dataset.eventDate ?? '') < today;
+      if (past || (limit && shown >= limit)) el.hidden = true;
+      else shown++;
+    });
+    const empty = group.querySelector<HTMLElement>('[data-events-empty]');
+    if (empty) empty.hidden = shown > 0;
+  });
+</script>

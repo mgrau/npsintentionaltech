@@ -1,0 +1,118 @@
+# The Resources page. Items appear in each section in "order".
+# section: book | research | systems | groups
+# source is the small orange label above the link; note is the gray line under it (optional).
+
+# ---------- A book on the subject ----------
+- id: digital-delusion
+  order: 1
+  section: book
+  title: The Digital Delusion
+  source: Jared Cooney Horvath, PhD, MEd
+  url: https://prince-books.com/search?q=the%20digital%20delusion
+  note: Available at Prince Books in downtown Norfolk.
+  book: true
+
+# ---------- Research and reporting ----------
+- id: unesco-ed-tech-tragedy
+  order: 1
+  section: research
+  title: An Ed-Tech Tragedy?
+  source: UNESCO
+  url: https://www.unesco.org/en/digital-education/ed-tech-tragedy
+
+- id: science-news-screen-limits
+  order: 2
+  section: research
+  title: The science behind limiting screens in schools
+  source: Science News
+  url: https://www.sciencenews.org/article/science-school-screen-limits-devices
+
+- id: handwriting-vs-typing
+  order: 3
+  section: research
+  title: 'The Neuroscience Behind Writing: Handwriting vs. Typing'
+  source: PubMed Central
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11943480/
+
+- id: stanford-ai-evidence
+  order: 4
+  section: research
+  title: Understanding the Evidence Base on AI in K-12 Education
+  source: Stanford SCALE Initiative
+  url: https://scale.stanford.edu/research-in-action/understanding-evidence-base-ai-k12-education
+
+- id: studies-doc
+  order: 5
+  section: research
+  title: Studies on the EdTech programs used in Norfolk Public Schools
+  source: Our working document
+  url: https://docs.google.com/document/d/18Lhjca60rg_ZQA8adD0CAuCMKZyUUJxUKO99-onkIWU/edit?tab=t.0
+  note: Lexia, Edmentum Exact Path, Zearn and Benchmark Advance. A work in progress.
+
+# ---------- Other school systems cutting back ----------
+- id: fairfax-resolution
+  order: 1
+  section: systems
+  title: Fairfax County Public Schools passes a screen time resolution
+  source: WUSA9
+  url: https://www.wusa9.com/article/news/education/fairfax-county-public-schools-screen-time-resolution/65-ea42c494-bddf-47d9-ab7e-c111056c53e5
+
+- id: virginia-beach-chromebooks
+  order: 2
+  section: systems
+  title: Virginia Beach changes Chromebook use in elementary school
+  source: WTKR News 3
+  url: https://www.wtkr.com/news/in-the-community/virginia-beach/virginia-beach-students-head-back-to-class-on-monday-with-some-changes-to-chromebook-use
+
+- id: chesterfield-chromebooks
+  order: 3
+  section: systems
+  title: Chesterfield County rethinks take-home Chromebooks for elementary students
+  source: VPM News
+  url: https://www.vpm.org/news/2026-08-25/ccps-elementary-google-chromebook-device-takehome-pandemic/
+
+- id: cardinal-news-parents
+  order: 4
+  section: systems
+  title: Virginia parents call for less screen time and more intentional use of technology
+  source: Cardinal News
+  url: https://cardinalnews.org/2026/08/28/parents-call-for-less-screen-time-more-intentional-use-of-technology-in-schools/
+
+- id: la-screen-limits
+  order: 5
+  section: systems
+  title: Screen limits begin in Los Angeles schools
+  source: NPR
+  url: https://www.npr.org/2026/08/11/nx-s1-5913745/screen-limits-begin-la-schools
+
+- id: sweden
+  order: 6
+  section: systems
+  title: Sweden cuts back on screens in school
+  source: BBC News
+  url: https://www.bbc.com/news/articles/cly0vk77vdko
+
+- id: sbs-dfs-database
+  order: 7
+  section: systems
+  title: Intentional EdTech Database
+  source: Schools Beyond Screens and Distraction-Free Schools
+  url: https://docs.google.com/spreadsheets/d/1k46VkFBIFgETIErq09JsqIASJzOCAnPe1JcODxOA-sg/edit?gid=1633699863
+  note: A running list of districts that have limited, or are considering limits on, EdTech and screens.
+
+# ---------- Groups with aligned goals ----------
+- id: schools-beyond-screens
+  order: 1
+  section: groups
+  title: Schools Beyond Screens
+  source: National network
+  url: https://www.schoolsbeyondscreens.com/find-chapter
+  note: A national network of parent chapters.
+
+- id: fairfax-parents
+  order: 2
+  section: groups
+  title: Fairfax County Parents for Intentional Tech
+  source: Northern Virginia
+  url: https://www.fcps-intentionaltech.org/
+  note: Parents whose advocacy helped lead to Fairfax County’s new limits.

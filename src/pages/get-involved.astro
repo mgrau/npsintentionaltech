@@ -1,0 +1,87 @@
+---
+import Base from '../layouts/Base.astro';
+import Events from '../components/Events.astro';
+import { site, joinMailto, mailto } from '../site';
+---
+
+<Base title="Get Involved" description="Ways Norfolk parents can help: join the mailing list, speak at a School Board meeting, and contact officials.">
+  <header class="page-head">
+    <div class="wrap">
+      <h1>Get involved</h1>
+      <p class="lede">School boards respond to the parents they hear from. Pick one thing to do this week.</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="wrap narrow">
+      <ol class="steps">
+        <li>
+          <h2>Join the mailing list</h2>
+          <p><a href={joinMailto}>Email us</a> and we will keep you posted on meetings and ways to help.</p>
+        </li>
+        <li>
+          <h2>Speak at a School Board meeting</h2>
+          <p>
+            Three minutes from a parent carries real weight, and several parents at one meeting carry more.
+            <a href="#speak">See how to sign up</a>, and
+            <a href={mailto('Speaking at a School Board meeting')}>email us</a> if you would like to coordinate your
+            comment with ours.
+          </p>
+        </li>
+        <li>
+          <h2>Email School Board members</h2>
+          <p>
+            The more people they hear from, the better. Find each member on the
+            <a href="https://www.npsk12.com/our-division/school-board/school-board-members" rel="noopener">Norfolk School Board members page</a>.
+            A sentence or two about your own child or classroom matters more than any form letter.
+          </p>
+        </li>
+        <li>
+          <h2>Contact your state delegate and senator</h2>
+          <p>
+            The General Assembly sets testing rules and funding that push screens into classrooms, and screen time is
+            expected to come up in the 2027 session. Find your legislators with
+            <a href="https://whosmy.vga.virginia.gov/" rel="noopener">Who&rsquo;s My Legislator</a>.
+          </p>
+        </li>
+        <li>
+          <h2>Comment to the Virginia Board of Education</h2>
+          <p>
+            The state Board of Education takes public comment at its meetings.
+            <a href="https://www.doe.virginia.gov/data-policy-funding/virginia-board-of-education/information-on-attending-board-meetings" rel="noopener">How to comment to the Virginia Board of Education</a>.
+          </p>
+        </li>
+        <li>
+          <h2>Put up a flyer and spread the word</h2>
+          <p>
+            Print our <a href="https://docs.google.com/presentation/d/1bL6BMw5ZWHREEqU2FGqJ6J1FBHc3eO2KUR3nrMWQVBQ/edit" rel="noopener">flyer</a>
+            for your library branch or community board, follow and share
+            <a href={site.instagram} rel="noopener">our Instagram</a>, and find us on
+            <a href={site.reddit} rel="noopener">r/norfolk</a>.
+          </p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section tint" id="speak" aria-labelledby="speak-heading">
+    <div class="wrap split">
+      <div>
+        <h2 id="speak-heading">How to speak at a School Board meeting</h2>
+        <p>
+          Email <a href={`mailto:schoolboardclerk@nps.k12.va.us?subject=${encodeURIComponent('Citizens Comments sign-up')}`}>schoolboardclerk@nps.k12.va.us</a>
+          and ask to be added to the &ldquo;Citizens Comments Sign Up Sheet,&rdquo; then check in and mark yourself
+          present when you arrive. You can also sign up in person before public comments begin. Each speaker gets three
+          minutes.
+        </p>
+        <p>
+          <a href="https://go.boarddocs.com/vsba/nps/Board.nsf/Public" rel="noopener">Meeting agendas and schedule on BoardDocs</a>
+        </p>
+        <p>
+          Want to hear how it sounds? <a href="/watch/">Watch our first comment.</a>
+        </p>
+      </div>
+      <Events limit={1} heading="h3" />
+    </div>
+  </section>
+</Base>
